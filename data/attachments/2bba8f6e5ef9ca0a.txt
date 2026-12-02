@@ -1,0 +1,1 @@
+[33mWARNING [0m urllib3.connectionpool:connectionpool.py:868 Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='localhost', port=52875): Read timed out. (read timeout=120)")': /session/d77984a52c6f5b2109991e4271ffaa1c

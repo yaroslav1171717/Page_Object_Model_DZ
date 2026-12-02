@@ -3,73 +3,73 @@
   "children" : [ {
     "name" : "Test defects",
     "children" : [ {
-      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=60543): Read timed out. (read timeout=120)",
+      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=52875): Read timed out. (read timeout=120)",
       "children" : [ {
         "name" : "Открытие контакта со страницы Дашборда, ввод текста и проверка ввода через страницу Контакты",
-        "uid" : "e3e4e2a9f78de044",
-        "parentUid" : "4c43deb169e9d7ff44ce1b89d5a695dc",
+        "uid" : "a1990a49bcc8828f",
+        "parentUid" : "afaaa9462af08476ee6c228cd961216b",
         "status" : "broken",
         "time" : {
-          "start" : 1793553846403,
-          "stop" : 1793553966498,
-          "duration" : 120095
+          "start" : 1796204714963,
+          "stop" : 1796204834993,
+          "duration" : 120030
         },
         "flaky" : false,
         "newFailed" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "4c43deb169e9d7ff44ce1b89d5a695dc"
+      "uid" : "afaaa9462af08476ee6c228cd961216b"
     }, {
-      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=52637): Read timed out. (read timeout=120)",
+      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=43253): Read timed out. (read timeout=120)",
       "children" : [ {
         "name" : "Проверка кнопок меню в шапке со страницы Дашборды",
-        "uid" : "135fa21097ba1f9",
-        "parentUid" : "bef790bcbc13e1e232c846b619c12799",
+        "uid" : "1ca5214606c97c63",
+        "parentUid" : "1725a8f14e9d83be25c6ad8493afc476",
         "status" : "broken",
         "time" : {
-          "start" : 1793554147058,
-          "stop" : 1793554267133,
-          "duration" : 120075
+          "start" : 1796205015523,
+          "stop" : 1796205135569,
+          "duration" : 120046
         },
         "flaky" : false,
         "newFailed" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "bef790bcbc13e1e232c846b619c12799"
+      "uid" : "1725a8f14e9d83be25c6ad8493afc476"
     }, {
-      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=43759): Read timed out. (read timeout=120)",
+      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=37825): Read timed out. (read timeout=120)",
       "children" : [ {
         "name" : "Открытие сделки со страницы Дашборда, ввод текста и проверка ввода через страницу Сделок",
-        "uid" : "9d31c234c0e66e62",
-        "parentUid" : "78e644ab0fefc914e4fbdb52eeb84bfd",
+        "uid" : "cf723dc9cbb48388",
+        "parentUid" : "42ab4b7461b9497e50570c3bd05804e3",
         "status" : "broken",
         "time" : {
-          "start" : 1793554447633,
-          "stop" : 1793554567728,
-          "duration" : 120095
+          "start" : 1796205316104,
+          "stop" : 1796205436201,
+          "duration" : 120097
         },
         "flaky" : false,
         "newFailed" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "78e644ab0fefc914e4fbdb52eeb84bfd"
+      "uid" : "42ab4b7461b9497e50570c3bd05804e3"
     }, {
-      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=41703): Read timed out. (read timeout=120)",
+      "name" : "urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=39317): Read timed out. (read timeout=120)",
       "children" : [ {
         "name" : "Тестирование авторизации",
-        "uid" : "4cdee29521934e72",
-        "parentUid" : "17757d1458d45cd9fa5a2cdb177364fa",
+        "uid" : "d12d48cff7dd958d",
+        "parentUid" : "8e8647e3520d608edb2cc4955bc1862e",
         "status" : "broken",
         "time" : {
-          "start" : 1793554748221,
-          "stop" : 1793554868238,
-          "duration" : 120017
+          "start" : 1796205616669,
+          "stop" : 1796205736697,
+          "duration" : 120028
         },
         "flaky" : false,
         "newFailed" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "17757d1458d45cd9fa5a2cdb177364fa"
+      "uid" : "8e8647e3520d608edb2cc4955bc1862e"
     } ],
     "uid" : "bdbf199525818fae7a8651db9eafe741"
   } ],
